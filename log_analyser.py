@@ -23,8 +23,8 @@ THRESHOLDS = {
 
 TS = re.compile(r"(\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2})")
 IP = re.compile(r"\b(\d{1,3}(?:\.\d{1,3}){3})\b")
-ACTION = re.compile(r"\b(ALLOW|BLOCK|DENY|DROP|ACCEPT|REJECT)\b", re.I)
-PORT = re.compile(r":(\d{1,5})\b")
+ACTION = re.compile(r"\b(ALLOW|BLOCK|DENY|DROP|ACCEPT|REJECT)", re.I)
+PORT = re.compile(r"port=(\d{1,5})\b")
 PROTO = re.compile(r"\b(TCP|UDP|ICMP)\b", re.I)
 AUTH_EVENT = re.compile(
     r"\b(LOGIN_?SUCCES{1,4}|LOGIN_?FAIL(?:ED|URE)?|ACCOUNT_?LOCK(?:ED|OUT)?|LOCKOUT|LOGOUT)\b",
