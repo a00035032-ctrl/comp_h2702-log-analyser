@@ -1,13 +1,13 @@
-# COMP_H2702 — Scenario A: Security Log Investigation
+# COMP_H2702 - Scenario A: Security Log Investigation
 
-Reads data/firewall.log and data/authentication.log, correlates IPs
-against data/suspicious_ips.txt, scores risk, writes output/report.txt,
+Reads firewall.log and authentication.log, correlates IPs
+against suspicious_ips.txt, scores risk, writes outputs in report.txt,
 report.json, report.csv.
 
 Synthetic teaching data only.
 
 ## Run
-    python log_analyser.py
+    py log_analyser.py
 
 ## Requirements
 Python 3.10+. Standard library only. No pip install needed.
@@ -18,4 +18,4 @@ with >=20 blocks, >=50 failed logins, any lockout, or >=5 watchlist hits.
 
 ## Error handling
 Missing files print [ERROR] and the run continues. Malformed lines are
-counted and skipped. If nothing parses, [FATAL] and clean exit.
+counted and skipped.
